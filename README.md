@@ -1,3 +1,5 @@
+This is archived as the functionality is in quality checks workflow in https://github.com/NHSDigital/eps-common-workflows
+
 # EPS cfn-lint action
 
 This action runs cfn-lint for all yaml files under cloudformation or SAMtemplates folders.   
